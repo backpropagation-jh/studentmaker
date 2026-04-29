@@ -2,6 +2,8 @@
 
 > 나만의 학생을 키우고 성장시키는 시뮬레이션 게임 프로젝트
 
+
+Are you interested? then [email me](mailto:mhy9203.develop@gmail.com)
 ---
 
 ## 📖 프로젝트 개요
